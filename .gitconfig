@@ -65,5 +65,8 @@
 	cl = clone --recursive
         cls = clone --depth 1
         unshallow = fetch --unshallow
+        message = show -s
 [includeIf "gitdir:~/workspaces/"]
         path = ~/workspaces/.gitconfig
+[includeIf "gitdir:~/src/"]
+        path = ~/src/.gitconfig

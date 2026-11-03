@@ -38,6 +38,9 @@ docs/superpowers/plans/
 
 docs/adr/
 
+**/.claude/check.sh
+**/.claude/dev-workflow/
+
 # codegraph
 .codegraph/
 
