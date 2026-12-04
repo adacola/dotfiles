@@ -37,6 +37,7 @@ docs/superpowers/plans/
 **/.playwright-mcp/
 
 docs/adr/
+GLOSSARY.md
 
 **/.claude/check.sh
 **/.claude/dev-workflow/
@@ -48,3 +49,5 @@ docs/adr/
 # graphify
 # 個人的使用のためにとりあえず無効化対象としておき、チームで使用したい場合のみ手動でaddする運用
 graphify-out/
+
+**/.claude/settings.local.json

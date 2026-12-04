@@ -16,9 +16,11 @@
         s = status -s
         ss = status
         w = switch
+        wc = switch -d
         a = add
         aa = add -A
         unstage = restore --staged
+        unchange = checkout --
         c = commit -m
         ca = commit -a -m
         amend = commit --amend
@@ -26,8 +28,9 @@
         b = branch
         ba = branch -a
         create = switch -c
-        wm = switch master
+        wms = switch master
         wma = switch main
+        wm  = switch main
         wd = switch develop
         cp = cherry-pick
         sw = show
@@ -35,23 +38,23 @@
         dh = diff HEAD
         dh1 = diff HEAD~1
         dh2 = diff HEAD~2
-        dm = diff master
+        dms = diff master
         dma = diff main
+        dm  = diff main
         dd = diff develop
         pl = pull
         plo = pull origin
-        plom = pull origin master
+        ploms = pull origin master
         ploma = pull origin main
+        plom  = pull origin main
         plod = pull origin develop
         f = fetch -p
-        mg = merge
+        mg = merge --no-ff
         mf = merge --ff
+        dry-run = merge --no-commit --no-ff
+        merge-abort = merge --abort
         rb = rebase
         ri = rebase -i
-        pl = pull
-        plo = pull origin
-        plom = pull origin master
-        ploma = pull origin main
         bm = branch --merged
         bnm = branch --no-merged
         rename = branch -m
@@ -66,6 +69,8 @@
         cls = clone --depth 1
         unshallow = fetch --unshallow
         message = show -s
+        hash = show --format='%h' --no-patch
+        hash-full = show --format='%H' --no-patch
 [includeIf "gitdir:~/workspaces/"]
         path = ~/workspaces/.gitconfig
 [includeIf "gitdir:~/src/"]
